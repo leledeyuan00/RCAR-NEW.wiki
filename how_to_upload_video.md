@@ -2,7 +2,7 @@
 
 1. sign in
 
-    ![sing in](https://raw.githubusercontent.com/wiki/leledeyuan00/RCAR-NEW/rcar/upload_video/Selection_002.png)
+    ![sign in](https://raw.githubusercontent.com/wiki/leledeyuan00/RCAR-NEW/rcar/upload_video/Selection_002.png)
 
 2. click your current Submission(s)
 
